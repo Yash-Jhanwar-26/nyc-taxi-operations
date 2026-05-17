@@ -1,0 +1,22 @@
+# Raw data files (too large for GitHub)
+data/raw/
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google Colab
+/content/drive/
